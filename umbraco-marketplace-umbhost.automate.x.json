@@ -26,8 +26,87 @@
   "RelatedPackages": [
     {
       "PackageId": "Umbraco.Automate",
-      "Description": "Core automation system for Umbraco CMS"
+      "Description": "Umbraco's automation system, which runs every connector"
+    },
+    {
+      "GroupTitle": "Schedule posts from the backoffice",
+      "PackageId": "UmbSocial",
+      "Description": "The free social media scheduler for the Umbraco backoffice"
+    },
+    {
+      "GroupTitle": "Other network connectors",
+      "PackageId": "UmbHost.Automate.Bluesky",
+      "Description": "Post to Bluesky"
+    },
+    {
+      "PackageId": "UmbHost.Automate.Mastodon",
+      "Description": "Post to Mastodon"
+    },
+    {
+      "PackageId": "UmbHost.Automate.LinkedIn",
+      "Description": "Post to a LinkedIn company page or profile"
+    },
+    {
+      "PackageId": "UmbHost.Automate.Meta",
+      "Description": "Post to Facebook and Instagram"
+    },
+    {
+      "PackageId": "UmbHost.Automate.Threads",
+      "Description": "Post to Threads"
+    },
+    {
+      "PackageId": "UmbHost.Automate.Pinterest",
+      "Description": "Pin to Pinterest"
+    },
+    {
+      "PackageId": "UmbHost.Automate.GoogleBusiness",
+      "Description": "Post to Google Business Profile"
+    },
+    {
+      "PackageId": "UmbHost.Automate.Teams",
+      "Description": "Post cards to a Microsoft Teams channel or chat"
+    },
+    {
+      "GroupTitle": "More UmbHost.Automate connectors",
+      "PackageId": "UmbHost.Automate.GitHub",
+      "Description": "GitHub connection, actions, jsonpath filter and webhook authenticator for Umbraco Automate"
+    },
+    {
+      "PackageId": "UmbHost.Automate.Teamwork",
+      "Description": "Teamwork Projects connection and actions for Umbraco Automate"
     }
   ],
-  "LookingForContributors": true
+  "LookingForContributors": true,
+  "PackagesByAuthor": [
+    "UmbSocial",
+    "UmbSocial.Pro",
+    "UmbSocial.AI",
+    "UmbSocial.Engage",
+    "UmbHost.Automate.Bluesky",
+    "UmbHost.Automate.Mastodon",
+    "UmbHost.Automate.LinkedIn",
+    "UmbHost.Automate.Meta",
+    "UmbHost.Automate.Threads",
+    "UmbHost.Automate.Pinterest",
+    "UmbHost.Automate.GoogleBusiness",
+    "UmbHost.Automate.Teams",
+    "UmbHost.Automate.GitHub",
+    "UmbHost.Automate.Teamwork",
+    "UmbCheckout",
+    "UmbCheckout.Stripe",
+    "UmbCheckout.Stripe.Forms",
+    "UmbCheckout.uSync",
+    "UmbCheckout.Stripe.uSync",
+    "UmbCheckout.Core.Addons",
+    "UmbHost.Tables",
+    "UmbHost.FallbackTextProperty",
+    "UmbHost.FallbackImagePickerProperty",
+    "Umbraco.Community.Forms.uCaptcha",
+    "Umbraco.Community.Forms.Intl_Tel_Input",
+    "UmbHost.GreenStack.Umbraco",
+    "UmbHost.GreenStack.Umbraco.UmBootstrap",
+    "UmbHost.GreenStack.Umbraco.TheStarterKit",
+    "UmbHost.GreenStack.Umbraco.CleanStarterKit",
+    "UmbHost.GreenStack.Umbraco.Configuration"
+  ]
 }
